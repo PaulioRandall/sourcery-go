@@ -1,2 +1,3 @@
-# sourcery-go
+# Sourcery
+
 Personalised adapter for webview-go.
